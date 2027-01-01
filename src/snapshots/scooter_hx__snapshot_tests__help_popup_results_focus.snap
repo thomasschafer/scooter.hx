@@ -8,27 +8,27 @@ canvas: 120x40
 02 |  └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘  |
 03 |  ┌─Replace text─────────────────────────────────────────────────────────────────────────────────────────────────────┐  |
 04 |  │                                                                                                                  │  |
-05 |  └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘  |
-06 |         ┌────────────────────────────────────────────────Help────────────────────────────────────────────────┐         |
-07 |  Results│ <space> toggle                                                                                     │0.000s]  |
-08 |         │     <a> toggle all                                                                                 │         |
-09 |  [x] fix│     <v> toggle multi-select mode                                                                   │         |
-10 |         │   <A-;> flip multi-select direction                                                                │         |
-11 |         │     <e> open in editor                                                                             │         |
-12 |         │   <A-o> open in background                                                                         │         |
-13 |         │   <esc> back to search fields                                                                      │         |
-14 |         │   <A-h> hide Scooter                                                                               │         |
-15 |         │     <j> down                                                                                       │         |
-16 |         │     <k> up                                                                                         │         |
-17 |         │   <C-u> up half a page                                                                             │         |
-18 |         │   <C-d> down half a page                                                                           │         |
-19 |         │   <C-b> up a full page                                                                             │         |
-20 |         │   <C-f> down a full page                                                                           │         |
-21 |         │     <g> jump to top                                                                                │         |
-22 |         │     <G> jump to bottom                                                                             │         |
-23 |         │ <enter> replace selected                                                                           │         |
-24 |         │   <C-l> toggle text wrapping in preview                                                            │         |
-25 |         │   <C-t> toggle hidden files                                                                        │         |
+05 |  └──────┌────────────────────────────────────────────────Help────────────────────────────────────────────────┐──────┘  |
+06 |         │ <space> toggle                                                                                     │         |
+07 |  Results│     <a> toggle all                                                                                 │0.000s]  |
+08 |         │     <v> toggle multi-select mode                                                                   │         |
+09 |  [x] fix│   <A-;> flip multi-select direction                                                                │         |
+10 |         │     <e> open in editor                                                                             │         |
+11 |         │   <A-o> open in background                                                                         │         |
+12 |         │   <esc> back to search fields                                                                      │         |
+13 |         │   <A-h> hide Scooter                                                                               │         |
+14 |         │     <j> down                                                                                       │         |
+15 |         │     <k> up                                                                                         │         |
+16 |         │   <C-u> up half a page                                                                             │         |
+17 |         │   <C-d> down half a page                                                                           │         |
+18 |         │   <C-b> up a full page                                                                             │         |
+19 |         │   <C-f> down a full page                                                                           │         |
+20 |         │     <g> jump to top                                                                                │         |
+21 |         │     <G> jump to bottom                                                                             │         |
+22 |         │ <enter> replace selected                                                                           │         |
+23 |         │   <C-l> toggle text wrapping in preview                                                            │         |
+24 |         │   <C-t> toggle hidden files                                                                        │         |
+25 |         │   <A-i> toggle ignored files                                                                       │         |
 26 |         │   <A-m> toggle multiline                                                                           │         |
 27 |         │   <A-e> toggle escape sequences                                                                    │         |
 28 |         │   <C-r> reset                                                                                      │         |
@@ -49,27 +49,27 @@ tags:
 02: 2-118 text
 03: 2-118 text
 04: 2-3 text | 117-118 text
-05: 2-118 text
-06: 9-58 popup-border | 58-62 popup | 62-111 popup-border
-07: 2-9 text | 9-10 popup-border | 10-11 popup | 11-18 info | 18-19 popup | 19-25 text | 25-110 popup | 110-111 popup-border | 111-118 diff-added
-08: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-29 text | 29-110 popup | 110-111 popup-border
-09: 2-9 selection | 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-43 text | 43-110 popup | 110-111 popup-border | 111-118 preview
-10: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-46 text | 46-110 popup | 110-111 popup-border | 111-118 preview
-11: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
-12: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-37 text | 37-110 popup | 110-111 popup-border | 111-118 preview
-13: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-40 text | 40-110 popup | 110-111 popup-border | 111-118 preview
-14: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-31 text | 31-110 popup | 110-111 popup-border | 111-118 preview
-15: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-23 text | 23-110 popup | 110-111 popup-border | 111-118 preview
-16: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-21 text | 21-110 popup | 110-111 popup-border | 111-118 preview
-17: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
-18: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
-19: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
-20: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
-21: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-30 text | 30-110 popup | 110-111 popup-border | 111-118 preview
-22: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
-23: 9-10 popup-border | 10-11 popup | 11-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
-24: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-50 text | 50-110 popup | 110-111 popup-border | 111-118 preview
-25: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-38 text | 38-110 popup | 110-111 popup-border | 111-118 preview
+05: 2-9 text | 9-58 popup-border | 58-62 popup | 62-111 popup-border | 111-118 text
+06: 9-10 popup-border | 10-11 popup | 11-18 info | 18-19 popup | 19-25 text | 25-110 popup | 110-111 popup-border
+07: 2-9 text | 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-29 text | 29-110 popup | 110-111 popup-border | 111-118 diff-added
+08: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-43 text | 43-110 popup | 110-111 popup-border
+09: 2-9 selection | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-46 text | 46-110 popup | 110-111 popup-border | 111-118 preview
+10: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
+11: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-37 text | 37-110 popup | 110-111 popup-border | 111-118 preview
+12: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-40 text | 40-110 popup | 110-111 popup-border | 111-118 preview
+13: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-31 text | 31-110 popup | 110-111 popup-border | 111-118 preview
+14: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-23 text | 23-110 popup | 110-111 popup-border | 111-118 preview
+15: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-21 text | 21-110 popup | 110-111 popup-border | 111-118 preview
+16: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
+17: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
+18: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
+19: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
+20: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-30 text | 30-110 popup | 110-111 popup-border | 111-118 preview
+21: 9-10 popup-border | 10-15 popup | 15-18 info | 18-19 popup | 19-33 text | 33-110 popup | 110-111 popup-border | 111-118 preview
+22: 9-10 popup-border | 10-11 popup | 11-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
+23: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-50 text | 50-110 popup | 110-111 popup-border | 111-118 preview
+24: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-38 text | 38-110 popup | 110-111 popup-border | 111-118 preview
+25: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-39 text | 39-110 popup | 110-111 popup-border | 111-118 preview
 26: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 preview
 27: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-42 text | 42-110 popup | 110-111 popup-border | 111-118 preview
 28: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-24 text | 24-110 popup | 110-111 popup-border | 111-118 preview

@@ -155,6 +155,7 @@ Bindings are written in Helix's key syntax.
 | `search.results.toggle_selected_inclusion` | `space` | Toggle whether the currently highlighted result will be replaced or ignored |
 | `search.results.trigger_replacement` | `enter` | Trigger a replacement |
 | `search.toggle_hidden_files` | `C-t` | Toggle inclusion of hidden files and directories, such as those whose name starts with a dot (.) |
+| `search.toggle_ignored_files` | `A-i` | Toggle inclusion of files and directories excluded by ignore files, such as `.gitignore` and `.ignore` |
 | `search.toggle_interpret_escape_sequences` | `A-e` | Toggle interpretation of escape sequences in replacement text (\n becomes newline, \t becomes tab, \\ becomes backslash) |
 | `search.toggle_multiline` | `A-m` | Toggle multiline search mode, which allows patterns to match across line boundaries |
 | `search.toggle_preview_wrapping` | `C-l` | Toggle wrapping of lines that don't fit within the width of the preview |
