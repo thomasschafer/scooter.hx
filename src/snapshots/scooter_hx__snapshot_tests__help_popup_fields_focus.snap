@@ -22,15 +22,15 @@ canvas: 120x40
 16 |  │      │   <A-u> unlock pre-populated fields                                                                │      │  |
 17 |  └──────│   <C-l> toggle text wrapping in preview                                                            │──────┘  |
 18 |  ┌─Files│   <C-t> toggle hidden files                                                                        │──────┐  |
-19 |  │      │   <A-m> toggle multiline                                                                           │      │  |
-20 |  └──────│   <A-e> toggle escape sequences                                                                    │──────┘  |
-21 |         │   <C-r> reset                                                                                      │         |
-22 |  Results│   <C-h> help                                                                                       │         |
-23 |         │   <esc> close popup                                                                                │         |
-24 |         │   <C-c> quit                                                                                       │         |
-25 |         │   <A-h> hide Scooter                                                                               │         |
-26 |         └────────────────────────────────────────────────────────────────────────────────────────────────────┘         |
-27 |                                                                                                                        |
+19 |  │      │   <A-i> toggle ignored files                                                                       │      │  |
+20 |  └──────│   <A-m> toggle multiline                                                                           │──────┘  |
+21 |         │   <A-e> toggle escape sequences                                                                    │         |
+22 |  Results│   <C-r> reset                                                                                      │         |
+23 |         │   <C-h> help                                                                                       │         |
+24 |         │   <esc> close popup                                                                                │         |
+25 |         │   <C-c> quit                                                                                       │         |
+26 |         │   <A-h> hide Scooter                                                                               │         |
+27 |         └────────────────────────────────────────────────────────────────────────────────────────────────────┘         |
 28 |                                                                                                                        |
 29 |                                                                                                                        |
 30 |                                                                                                                        |
@@ -63,12 +63,13 @@ tags:
 16: 2-3 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-46 text | 46-110 popup | 110-111 popup-border | 117-118 text
 17: 2-9 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-50 text | 50-110 popup | 110-111 popup-border | 111-118 text
 18: 2-9 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-38 text | 38-110 popup | 110-111 popup-border | 111-118 text
-19: 2-3 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 117-118 text
-20: 2-9 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-42 text | 42-110 popup | 110-111 popup-border | 111-118 text
-21: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-24 text | 24-110 popup | 110-111 popup-border
-22: 2-9 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-23 text | 23-110 popup | 110-111 popup-border
-23: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-30 text | 30-110 popup | 110-111 popup-border
-24: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-23 text | 23-110 popup | 110-111 popup-border
-25: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-31 text | 31-110 popup | 110-111 popup-border
-26: 9-111 popup-border
+19: 2-3 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-39 text | 39-110 popup | 110-111 popup-border | 117-118 text
+20: 2-9 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-35 text | 35-110 popup | 110-111 popup-border | 111-118 text
+21: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-42 text | 42-110 popup | 110-111 popup-border
+22: 2-9 text | 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-24 text | 24-110 popup | 110-111 popup-border
+23: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-23 text | 23-110 popup | 110-111 popup-border
+24: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-30 text | 30-110 popup | 110-111 popup-border
+25: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-23 text | 23-110 popup | 110-111 popup-border
+26: 9-10 popup-border | 10-13 popup | 13-18 info | 18-19 popup | 19-31 text | 31-110 popup | 110-111 popup-border
+27: 9-111 popup-border
 39: 19-101 info
