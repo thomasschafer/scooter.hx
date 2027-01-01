@@ -695,9 +695,9 @@ dependencies = [
 
 [[package]]
 name = "fancy-regex"
-version = "0.19.2"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d301f5bf187b3c295fce6468d3875037a0bccc5f6b151c63cac2f85babf21912"
+checksum = "f4c0c707940e9d2a4b631e00c38ca68e562893adadfb411ec81e4dad22e052f2"
 dependencies = [
  "bit-set",
  "regex-automata",
@@ -1286,15 +1286,6 @@ dependencies = [
 
 [[package]]
 name = "lru"
-version = "0.18.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ef9ac18847474e638e3702b76c65d4eb93428471a74778ef0f1be711717f89b5"
-dependencies = [
- "hashbrown 0.17.1",
-]
-
-[[package]]
-name = "lru"
 version = "0.19.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d4e2a1b977b42ee8b53a2a4adbd1183431c493f1d1960b7ccd893e2f0b9407ba"
@@ -1794,9 +1785,9 @@ dependencies = [
 
 [[package]]
 name = "scooter-core"
-version = "0.5.0"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2103229681fd7e6ef6da4beefe59129952816a6ce2d5cb10f7b69c0f19fb7e3b"
+checksum = "ea6cc4f2365b2072a194dc3e8ccd8e74227e954e6e02efff0baa2971e5fe2015"
 dependencies = [
  "anyhow",
  "bitflags",
@@ -1807,7 +1798,7 @@ dependencies = [
  "fancy-regex",
  "ignore",
  "log",
- "lru 0.18.5",
+ "lru",
  "memchr",
  "rayon",
  "regex",
@@ -1830,7 +1821,7 @@ dependencies = [
  "etcetera",
  "insta",
  "log",
- "lru 0.19.2",
+ "lru",
  "regex",
  "ropey",
  "scooter-core",
